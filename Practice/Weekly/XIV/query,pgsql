@@ -1,5 +1,0 @@
-select * from practice.practice_service_targets
-limit 10;
-
-select * FROM practice.practice_shipments
-LIMIT 10;
