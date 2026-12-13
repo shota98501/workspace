@@ -1,0 +1,67 @@
+Run the SQL setup and your SQL drill in the same PostgreSQL session.
+Field or metric	Definition
+booking_id	Unique booking identifier
+booked_date, arrival_date	Booking and scheduled arrival dates
+hotel, channel	Hotel type and booking source
+nights, guests	Positive whole-number counts
+refundable, cancelled	Flags restricted to 0 or 1
+nightly_rate	Positive room price in dollars
+Lead time	Arrival date minus booking date, in days. Must be at least one day.
+Booked value	Nights × nightly rate
+Cancelled value	Booked value for cancelled bookings
+Cancellation rate	Cancelled bookings ÷ all eligible bookings
+Value cancellation rate	Total cancelled value ÷ total booked value
+Assume all outcomes were finalized by November 7. Cancelled value measures the value attached to cancellations. Assessing actual revenue loss would also require refund, fee, and room-resale information.
+
+1. PostgreSQL · Compare booking and value cancellation rates — 25 minutes
+
+Return one row per booking month and hotel, showing booking count, cancelled count, booked value, cancelled value, cancellation rate, and value cancellation rate.
+
+Add the overall monthly value cancellation rate across all hotels and each hotel’s gap from it in percentage points.
+
+Submit: SQL and an explanation of the two denominators.
+
+Check: Calculate each booking’s value before summing. Overall monthly rates repeat across hotels. Preserve decimal division and handle zero denominators.
+
+2. Pandas · Validate bookings and dates — 20 minutes
+
+Remove exact duplicates, normalize channel names, and parse dates and prices while preserving cents. Validate the counts, flags, categories, and positive prices. Check that arrival follows booking by at least one day.
+
+Quarantine records with all applicable reasons. Add lead_days, booked_value, and cancelled_value to usable rows, then save bookings_clean.csv.
+
+Submit: Code, row-count reconciliation, and your missing-price decision.
+
+Check: Booking IDs are unique. Missing prices remain distinguishable from zero. A record with several problems receives several rejection reasons.
+
+3. Matplotlib and NumPy · Explore lead time and booking value — 25 minutes
+
+Create two charts:
+- Cancellation rate by lead-time band, using 1–7, 8–30, and 31–60 days, with booking counts.
+- A box plot of booked value by hotel.
+Use NumPy to calculate the median and 90th-percentile booked value separately for cancelled and retained bookings.
+
+Submit: Charts, percentile table, and three observations including one limitation.
+
+Check: Label dollars and percentages clearly. Consider hotel, refundability, and channel mix when interpreting differences.
+
+4. Scikit-learn · Predict cancellations at booking — 25 minutes
+
+Train logistic regression on June bookings and test on August bookings. July provides a gap so that June bookings’ outcomes are available before August begins. For this exercise, assume cancellation status is known by the scheduled arrival date.
+
+Use hotel, channel, lead time, nights, guests, refundability, and nightly rate as predictors. Build a preprocessing pipeline and compare against a DummyClassifier(strategy="prior").
+
+Report ROC-AUC and average precision for both models, plus precision and recall for logistic regression at a 0.5 threshold.
+
+Submit: Code, metrics, and a short explanation of which errors matter for a cancellation-prevention outreach list.
+
+Check: Both models use identical test rows, preprocessing learns from training data only, and cancellation outcomes stay out of the predictors.
+
+5. Power BI · Identify a hotel to investigate — 15 minutes
+
+Build cards for Bookings, Cancellation Rate, Booked Value, and Value Cancellation Rate. Add a monthly trend, a hotel comparison matrix, and booking-date, hotel, and channel slicers.
+
+Submit: DAX measures, a screenshot or layout sketch, and a three-sentence recommendation citing both booking counts and value.
+
+Check: Matrix totals calculate ratios from summed counts or amounts. All visuals respond to slicers. Include the additional evidence needed before changing booking policies and consider quarantined records.
+
+Send any task number with your attempt for feedback and checkpoints. Answers remain held until you try the exercises or request them.
