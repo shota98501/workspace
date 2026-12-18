@@ -15,3 +15,15 @@ GROUP BY
 booked_month,
 hotel
 ;
+
+SELECT 
+count(*) FILTER(
+    where cancelled = 1
+) as total_cancelled
+from practice_bookings;
+
+SELECT 
+count(*) FILTER(
+    where cancelled = 0
+) as total_booked
+from practice_bookings;
