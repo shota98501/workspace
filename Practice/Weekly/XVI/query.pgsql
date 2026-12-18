@@ -22,8 +22,19 @@ count(*) FILTER(
 ) as total_cancelled
 from practice_bookings;
 
-SELECT 
-count(*) FILTER(
-    where cancelled = 0
-) as total_booked
+
+
+--booked value(Nights × nightly rate)
+SELECT
+round(nights * nightly_rate) as booked_value
 from practice_bookings;
+
+--Cancelled value(Booked value for cancelled bookings)
+SELECT
+booking_id,
+round(nights * nightly_rate) as cancelled_value
+from practice_bookings
+WHERE cancelled = 1
+GROUP BY booking_id;
+
+--Cancellation rate(Cancelled bookings ÷ all eligible bookings)

@@ -1,0 +1,12 @@
+﻿Field or metric,Definition
+booking_id,Unique booking identifier
+"booked_date, arrival_date",Booking and scheduled arrival dates
+"hotel, channel",Hotel type and booking source
+"nights, guests",Positive whole-number counts
+"refundable, cancelled",Flags restricted to 0 or 1
+nightly_rate,Positive room price in dollars
+Lead time,"Arrival date minus booking date, in days. Must be at least one day."
+Booked value,Nights × nightly rate
+Cancelled value,Booked value for cancelled bookings
+Cancellation rate,Cancelled bookings ÷ all eligible bookings
+Value cancellation rate,Total cancelled value ÷ total booked value
