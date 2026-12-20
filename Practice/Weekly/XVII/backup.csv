@@ -1,0 +1,54 @@
+﻿1. PostgreSQL · Compare unit defects and cost impact — 25 minutes
+
+"Return one row per month and production line, containing batch count, planned units, defective units, defect rate, production cost, scrap cost, and scrap cost rate."
+
+Add the overall monthly scrap cost rate across all lines and each line’s gap from that rate in percentage points.
+
+Submit: SQL and an explanation of the two rate denominators.
+
+Check: Calculate costs for each batch before summing. Overall monthly rates repeat across lines. Preserve decimal division and handle zero denominators.
+
+2. Pandas · Validate production batches — 20 minutes
+
+"Remove exact duplicates, normalize line names, and parse dates and currency while preserving cents. Validate the categories, whole-number requirements, and ranges in the definitions."
+
+"Quarantine records with all applicable rejection reasons. Add production_cost, scrap_cost, and good_units to usable records. Save batches_clean.csv."
+
+"Submit: Code, raw-to-clean row-count reconciliation, and your missing-unit-cost decision."
+
+"Check: Batch IDs are unique, zero defects and zero days since service remain valid, and defective units never exceed planned units in the clean data."
+
+3. Matplotlib and NumPy · Explore maintenance and scrap costs — 25 minutes
+
+Create two charts:
+
+"Aggregate defect rate by maintenance-age band, using 0–14, 15–44, and 45–90 days, separately for each shift."
+A box plot of batch scrap cost by product.
+
+Use NumPy to calculate median and 90th-percentile scrap cost for each production line. Include zero-scrap batches and report batch counts.
+
+"Submit: Both charts, the percentile table, and three observations including one limitation."
+
+Check: Calculate defect rates from summed unit counts. Explain how batch size and product cost affect scrap-cost comparisons. Describe maintenance patterns as associations.
+
+4. Scikit-learn · Predict defective units before production — 25 minutes
+
+Train a RandomForestRegressor on July and August batches and test on September.
+
+"Use line, product, shift, planned units, machine age, days since service, and unit cost as predictors. Build a preprocessing pipeline and compare against a DummyRegressor predicting the training mean."
+
+"Report MAE in defective units per batch, overall and separately by production line. Use a fixed random seed and a small forest, such as 100 trees with a maximum depth of 6."
+
+"Submit: Code, metrics, and a short interpretation of the largest errors."
+
+Check: Preprocessing and the baseline learn from training data only. Both models use identical test rows. Predictors must be available before production.
+
+5. Power BI · Identify a line to investigate — 15 minutes
+
+"Build cards for Planned Units, Defect Rate, Scrap Cost, and Scrap Cost Rate. Add a monthly trend, a production-line comparison matrix, and date, product, and shift slicers."
+
+"Submit: DAX measures, a screenshot or layout sketch, and a three-sentence recommendation supported by unit counts and dollar amounts."
+
+"Check: Matrix totals recalculate rates from summed amounts. All visuals respond to slicers. Consider product mix, machine age, and quarantined batches before recommending maintenance changes."
+
+Send any task number with your attempt for review and checkpoints. Worked answers remain available after you try the exercises or request them.

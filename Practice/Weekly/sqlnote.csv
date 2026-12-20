@@ -1,0 +1,12 @@
+﻿Field or metric,Definition
+batch_id,Unique batch identifier
+"production_date, line, product, shift",Batch date and production assignment
+planned_units,"Positive whole-number batch size, known before production"
+machine_age_years,Positive whole-number machine age
+days_since_service,Nonnegative whole days since maintenance
+unit_cost,"Positive dollar cost per unit, known before production"
+defective_units,"Whole count from zero through planned units, observed afterward"
+Defect rate,Total defective units ÷ total planned units
+Production cost,Planned units × unit cost
+Scrap cost,Defective units × unit cost
+Scrap cost rate,Total scrap cost ÷ total production cost
