@@ -17,3 +17,19 @@ SELECT
 count(batch_id) as total_batch
 from practice.practice_batches
 LIMIT 5;
+
+--planned units
+SELECT
+sum(planned_units) as total_planned_units
+from practice.practice_batches;
+
+--defective units
+SELECT
+sum(defective_units) as total_defective_units
+from practice.practice_batches;
+
+--defect rate(Total defective units ÷ total planned units)
+SELECT
+round(
+    sum(defective_units) * 100.0 / NULLIF(sum(sum(planned_units)) over (), 0),2) as defect_rate
+from practice.practice_batches;
