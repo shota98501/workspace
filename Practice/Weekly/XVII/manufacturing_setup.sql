@@ -1,5 +1,5 @@
 
-CREATE TEMP TABLE practice_batches (
+CREATE TABLE practice.practice_batches (
     batch_id integer PRIMARY KEY,
     production_date date NOT NULL,
     line text NOT NULL,
@@ -12,7 +12,7 @@ CREATE TEMP TABLE practice_batches (
     defective_units integer NOT NULL
 );
 
-INSERT INTO practice_batches VALUES
+INSERT INTO practice.practice_batches VALUES
 (1, '2026-09-19', 'Line C', 'Bracket', 'Night', 561, 9, 75, 3.25, 35),
 (2, '2026-09-16', 'Line A', 'Bracket', 'Day', 262, 6, 54, 3.25, 11),
 (3, '2026-08-13', 'Line A', 'Housing', 'Night', 519, 1, 0, 14.40, 11),
