@@ -1,0 +1,10 @@
+﻿Field or metric,Definition
+order_id,Unique picking-job identifier
+"pick_date, warehouse, shift, zone",Production date and assignment
+units,Positive whole number of picked units
+sku_count,"Positive whole number of distinct SKUs, at most units"
+planned_walk_m,Nonnegative whole meters of planned walking
+pick_minutes,"Positive active labor minutes, preserving decimals"
+wrong_units,Whole count from zero through units
+Units per labor hour,Total units ÷ total picking hours
+Unit error rate,Total wrong units ÷ total units
