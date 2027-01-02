@@ -4,10 +4,9 @@ with cte as (
     select
         warehouse,
         date_trunc('month',pick_date)::date as pick_month,
-        count(order_id) as total_jobs,
+        count(*) as total_jobs,
         sum(units) as total_units,
-        round(sum(pick_minutes)) as total_picking_hours,
-        round(sum(units) / count(*)) as units_per_labor,
+        round(sum(pick_minutes)) / 60.0 as total_picking_hours,
         count(wrong_units) as total_wrong_units
     from practice.practice_picks
     GROUP BY 
@@ -17,17 +16,21 @@ with cte as (
 cte_rate as (
 SELECT
     *,
-    100.0 * total_wrong_units
-        / NULLIF(total_units ,0) as unit_error_rate,
+    total_units
+        / NULLIF(total_picking_hours,0)
+        as units_per_labor_hours,
 
-    100.0 * sum(total_units) over (
-            PARTITION BY pick_month
+    100.0 * total_wrong_units
+        / NULLIF(total_units ,0) as unit_error_rate_pct,
+
+    sum(total_units) over (
+        PARTITION BY pick_month
         ) / NULLIF(
-            sum(units_per_labor) over(
+            sum(total_picking_hours) over(
                 PARTITION BY pick_month
             ),
             0
-        ) as overall_unit_per_labor_rate
+        ) as overall_monthly_units_per_hour
 from cte
 )
 SELECT
@@ -35,11 +38,18 @@ warehouse,
 pick_month,
 total_jobs,
 total_units,
-total_picking_hours,
-units_per_labor,
+round(total_picking_hours,2) as total_picking_hours,
+round(units_per_labor_hours,2) as units_per_labor_hours,
 total_wrong_units,
-round(unit_error_rate,2) as unit_error_rate_pct,
-round(overall_unit_per_labor_rate) as overall_unit_per_labor_rate_pct
+round(unit_error_rate_pct,2) as unit_error_rate_pct,
+round(
+    overall_monthly_units_per_hour,2
+) as
+ overall_monthly_units_per_hour,
+round(
+    units_per_labor_hours - overall_monthly_units_per_hour,
+    2
+) as productivity_difference
 from cte_rate
 order by
 warehouse,

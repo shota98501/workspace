@@ -1,0 +1,120 @@
+order_id,pick_date,warehouse,shift,zone,units,sku_count,planned_walk_m,pick_minutes,wrong_units,pick_hours,correct_units,rejection_reasons
+517,2026-07-25,North,Day,Mixed,0,6,682,17.63,0,0 days 17:37:48,0,invalid_units;sku_count_exceeds_units
+1300,2026-07-27,South,Evening,Mixed,21,16,727,31.63,22,1 days 07:37:48,-1,wrong_units_exceed_units
+1153,2026-08-30,North,Day,Bulky,2,2,-1,9.07,0,0 days 09:04:12,2,invalid_planned_walk_m
+506,2026-09-10,Central,Evening,Mixed,31,31,616,,0,,31,invalid_pick_minutes
+928,2026-08-29,Central,Day,Mixed,22,18,311,25.78,-1,1 days 01:46:48,23,invalid_wrong_units
+2776,,South,Evening,Mixed,12,12,491,22.44,1,0 days 22:26:24,11,invalid_date
+73,2026-09-29,North,Day,Small,17,9,-1,10.39,0,0 days 10:23:24,17,invalid_planned_walk_m
+2406,2026-09-04,North,Evening,Mixed,30,31,407,31.43,0,1 days 07:25:48,30,sku_count_exceeds_units
+1525,2026-07-21,North,Day,Small,0,9,206,16.15,1,0 days 16:09:00,-1,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+2446,2026-09-09,North,Day,Bulky,39,13,-1,29.56,0,1 days 05:33:36,39,invalid_planned_walk_m
+853,2026-07-15,South,Day,Mixed,35,16,96,27.92,36,1 days 03:55:12,-1,wrong_units_exceed_units
+1336,2026-09-28,South,Day,Bulky,0,14,135,23.29,0,0 days 23:17:23.999999999,0,invalid_units;sku_count_exceeds_units
+622,,Central,Evening,Small,22,14,682,24.32,1,1 days 00:19:12,21,invalid_date
+722,2026-07-09,South,Evening,Small,3,3,211,12.19,4,0 days 12:11:24,-1,wrong_units_exceed_units
+2193,,North,Day,Small,24,14,642,27.57,0,1 days 03:34:11.999999999,24,invalid_date
+467,2026-09-17,South,Evening,Mixed,40,4,546,,1,,39,invalid_pick_minutes
+2448,2026-09-30,Central,Evening,Small,11,9,309,,0,,11,invalid_pick_minutes
+2754,,South,Evening,Bulky,20,1,196,22.32,0,0 days 22:19:12,20,invalid_date
+2764,2026-07-14,South,Evening,Small,1,1,191,5.95,-1,0 days 05:57:00,2,invalid_wrong_units
+1449,2026-09-24,North,Day,Mixed,27,21,-1,28.68,0,1 days 04:40:48,27,invalid_planned_walk_m
+1997,2026-08-21,North,Day,Mixed,18,3,714,19.01,-1,0 days 19:00:36,19,invalid_wrong_units
+1078,2026-07-20,North,Day,Mixed,21,17,45,,2,,19,invalid_pick_minutes
+1684,2026-08-10,North,Evening,Mixed,0,2,480,20.87,0,0 days 20:52:12,0,invalid_units;sku_count_exceeds_units
+137,2026-08-28,South,Day,Bulky,24,17,767,31.4,25,1 days 07:24:00,-1,wrong_units_exceed_units
+433,2026-09-25,Central,Evening,Mixed,0,7,397,16.67,0,0 days 16:40:12,0,invalid_units;sku_count_exceeds_units
+1931,2026-07-07,North,Evening,Mixed,20,12,536,,0,,20,invalid_pick_minutes
+566,,Central,Day,Small,37,33,466,33.07,0,1 days 09:04:12,37,invalid_date
+543,2026-08-16,Central,Day,Bulky,39,19,386,33.04,-1,1 days 09:02:24,40,invalid_wrong_units
+1398,,South,Day,Small,16,8,556,18.37,0,0 days 18:22:12,16,invalid_date
+567,2026-08-01,Central,Evening,Small,8,9,420,17.58,0,0 days 17:34:47.999999999,8,sku_count_exceeds_units
+1322,2026-07-01,Central,Day,Mixed,30,4,377,,0,,30,invalid_pick_minutes
+1152,2026-08-17,North,Day,Small,12,11,256,11.75,13,0 days 11:45:00,-1,wrong_units_exceed_units
+1076,2026-08-22,North,Evening,Bulky,14,11,731,,0,,14,invalid_pick_minutes
+778,2026-09-18,North,Day,Small,32,33,347,21.86,0,0 days 21:51:36,32,sku_count_exceeds_units
+2786,2026-08-23,Central,Day,Bulky,0,24,519,41.46,1,1 days 17:27:36,-1,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+1236,,South,Evening,Bulky,21,16,411,26.43,0,1 days 02:25:48,21,invalid_date
+534,,South,Day,Mixed,30,15,168,23.62,0,0 days 23:37:12,30,invalid_date
+1143,2026-08-19,North,Day,Small,23,3,-1,15.91,1,0 days 15:54:36,22,invalid_planned_walk_m
+1193,2026-08-08,South,Evening,Bulky,16,13,320,,0,,16,invalid_pick_minutes
+1793,2026-07-10,South,Day,Mixed,21,9,753,29.48,22,1 days 05:28:48,-1,wrong_units_exceed_units
+1410,2026-09-20,North,Day,Small,25,12,770,,0,,25,invalid_pick_minutes
+1228,,North,Day,Small,26,12,437,20.31,0,0 days 20:18:36,26,invalid_date
+2109,,South,Day,Mixed,36,8,746,32.27,0,1 days 08:16:12,36,invalid_date
+564,,North,Day,Small,16,5,98,9.87,1,0 days 09:52:12,15,invalid_date
+1052,2026-09-15,South,Evening,Mixed,32,1,187,,0,,32,invalid_pick_minutes
+2147,,North,Evening,Small,38,13,502,25.27,2,1 days 01:16:12,36,invalid_date
+1567,,Central,Day,Small,6,6,199,11.24,0,0 days 11:14:24,6,invalid_date
+538,2026-07-04,North,Evening,Bulky,36,37,370,25.7,0,1 days 01:42:00,36,sku_count_exceeds_units
+1482,2026-09-15,South,Day,Small,7,1,-1,16.33,0,0 days 16:19:48,7,invalid_planned_walk_m
+999,,South,Day,Bulky,17,9,382,21.14,1,0 days 21:08:24,16,invalid_date
+108,2026-07-15,South,Day,Small,35,36,270,34.94,0,1 days 10:56:24,35,sku_count_exceeds_units
+1923,,Central,Day,Small,28,21,308,27.76,0,1 days 03:45:36,28,invalid_date
+2713,,Central,Day,Mixed,16,9,263,20.33,0,0 days 20:19:48,16,invalid_date
+2485,2026-07-28,North,Evening,Small,0,13,789,25.78,0,1 days 01:46:48,0,invalid_units;sku_count_exceeds_units
+523,2026-08-22,Central,Day,Mixed,0,9,690,27.35,2,1 days 03:21:00,-2,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+424,,South,Day,Bulky,34,27,77,29.45,1,1 days 05:27:00,33,invalid_date
+2121,,South,Day,Small,31,7,660,22.69,0,0 days 22:41:24,31,invalid_date
+1095,,Central,Evening,Mixed,16,15,369,20.35,1,0 days 20:21:00,15,invalid_date
+2221,2026-09-26,Central,Day,Small,40,6,469,,41,,-1,invalid_pick_minutes;wrong_units_exceed_units
+2468,2026-07-20,South,Day,Small,7,4,131,,0,,7,invalid_pick_minutes
+2290,2026-07-20,South,Day,Mixed,17,18,769,23.77,1,0 days 23:46:12,16,sku_count_exceeds_units
+1184,2026-07-07,Central,Evening,Small,23,6,500,,1,,22,invalid_pick_minutes
+2472,2026-09-06,North,Evening,Bulky,3,1,392,,0,,3,invalid_pick_minutes
+437,2026-09-17,North,Evening,Small,0,12,105,17.19,0,0 days 17:11:24,0,invalid_units;sku_count_exceeds_units
+669,2026-09-18,South,Day,Small,14,10,556,23.47,15,0 days 23:28:12,-1,wrong_units_exceed_units
+364,2026-09-03,North,Evening,Small,0,25,300,30.67,1,1 days 06:40:12,-1,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+1144,2026-09-03,North,Day,Small,23,16,693,,1,,22,invalid_pick_minutes
+780,2026-07-31,Central,Evening,Mixed,38,5,22,21.47,39,0 days 21:28:12,-1,wrong_units_exceed_units
+2050,2026-09-10,Central,Evening,Bulky,9,5,391,,0,,9,invalid_pick_minutes
+2365,2026-09-25,Central,Day,Mixed,24,15,-1,21.8,1,0 days 21:48:00,23,invalid_planned_walk_m
+1134,2026-07-02,Central,Day,Mixed,4,2,-1,6.47,1,0 days 06:28:12,3,invalid_planned_walk_m
+539,2026-07-02,Central,Evening,Mixed,21,2,630,20.41,22,0 days 20:24:36,-1,wrong_units_exceed_units
+1854,2026-08-30,South,Evening,Bulky,3,4,744,17.81,0,0 days 17:48:36,3,sku_count_exceeds_units
+504,2026-09-11,South,Day,Mixed,18,6,84,13.72,-1,0 days 13:43:12,19,invalid_wrong_units
+2002,,North,Evening,Small,35,8,785,26.16,1,1 days 02:09:36,34,invalid_date
+606,2026-07-07,North,Day,Bulky,12,1,426,,0,,12,invalid_pick_minutes
+571,2026-08-27,South,Evening,Bulky,27,28,406,24.33,0,1 days 00:19:48,27,sku_count_exceeds_units
+2514,,Central,Evening,Bulky,20,19,122,24.55,0,1 days 00:33:00,20,invalid_date
+2528,2026-09-17,South,Day,Bulky,25,2,265,,1,,24,invalid_pick_minutes
+2144,2026-08-31,Central,Day,Mixed,33,19,267,,0,,33,invalid_pick_minutes
+937,2026-07-11,South,Day,Mixed,0,8,422,13.15,0,0 days 13:09:00,0,invalid_units;sku_count_exceeds_units
+164,2026-08-14,South,Evening,Small,36,10,461,,0,,36,invalid_pick_minutes
+2554,2026-07-19,South,Evening,Mixed,15,11,674,24.19,16,1 days 00:11:24,-1,wrong_units_exceed_units
+970,2026-07-08,Central,Day,Bulky,27,8,387,21.61,28,0 days 21:36:36,-1,wrong_units_exceed_units
+2547,2026-07-26,Central,Evening,Mixed,0,22,766,35.71,0,1 days 11:42:36,0,invalid_units;sku_count_exceeds_units
+2420,2026-08-15,Central,Evening,Mixed,0,8,82,19.51,1,0 days 19:30:36,-1,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+348,2026-09-11,South,Day,Mixed,15,1,534,16.91,16,0 days 16:54:36,-1,wrong_units_exceed_units
+741,2026-08-06,South,Evening,Small,24,11,544,,0,,24,invalid_pick_minutes
+2467,2026-09-08,North,Day,Small,6,6,609,15.75,-1,0 days 15:45:00,7,invalid_wrong_units
+1338,2026-08-26,South,Evening,Bulky,7,4,497,,0,,7,invalid_pick_minutes
+507,2026-07-04,North,Day,Bulky,39,40,397,27.81,0,1 days 03:48:36,39,sku_count_exceeds_units
+486,2026-08-29,North,Day,Small,31,22,620,26.06,-1,1 days 02:03:36,32,invalid_wrong_units
+814,,North,Day,Small,37,6,738,23.07,0,0 days 23:04:12,37,invalid_date
+725,2026-08-03,Central,Evening,Bulky,16,15,620,,0,,16,invalid_pick_minutes
+1781,2026-07-29,Central,Evening,Bulky,16,3,-1,14.15,0,0 days 14:09:00,16,invalid_planned_walk_m
+1190,2026-08-08,North,Day,Mixed,35,31,156,30.97,-1,1 days 06:58:12,36,invalid_wrong_units
+1621,2026-08-28,North,Evening,Bulky,21,5,-1,22.16,0,0 days 22:09:36,21,invalid_planned_walk_m
+362,2026-07-04,North,Evening,Bulky,28,5,712,,0,,28,invalid_pick_minutes
+1918,2026-07-05,North,Evening,Mixed,11,6,165,,1,,10,invalid_pick_minutes
+2215,2026-07-03,Central,Evening,Small,9,3,-1,10.56,1,0 days 10:33:36,8,invalid_planned_walk_m
+1803,2026-07-19,North,Evening,Bulky,8,3,-1,13.48,0,0 days 13:28:48,8,invalid_planned_walk_m
+439,2026-07-15,South,Day,Bulky,21,18,751,31.65,-1,1 days 07:39:00,22,invalid_wrong_units
+112,2026-07-11,Central,Day,Bulky,35,20,-1,34.0,1,1 days 10:00:00,34,invalid_planned_walk_m
+1710,2026-07-30,South,Day,Mixed,0,31,286,36.67,1,1 days 12:40:12,-1,invalid_units;wrong_units_exceed_units;sku_count_exceeds_units
+2200,2026-09-22,Central,Day,Small,9,10,363,12.17,0,0 days 12:10:12,9,sku_count_exceeds_units
+2388,2026-08-19,North,Day,Small,9,8,362,11.88,10,0 days 11:52:48,-1,wrong_units_exceed_units
+983,2026-07-07,South,Evening,Bulky,29,30,584,34.15,1,1 days 10:09:00,28,sku_count_exceeds_units
+1409,2026-09-18,North,Evening,Mixed,19,20,717,28.34,1,1 days 04:20:24,18,sku_count_exceeds_units
+569,2026-07-31,South,Day,Small,1,2,513,13.59,0,0 days 13:35:24,1,sku_count_exceeds_units
+2145,2026-09-03,South,Day,Bulky,9,5,524,21.91,-1,0 days 21:54:36,10,invalid_wrong_units
+887,2026-09-16,Central,Day,Small,7,4,-1,3.2,0,0 days 03:12:00,7,invalid_planned_walk_m
+658,2026-08-26,South,Day,Mixed,3,3,93,6.08,-1,0 days 06:04:48,4,invalid_wrong_units
+1760,2026-09-17,South,Evening,Small,36,22,386,31.89,37,1 days 07:53:24,-1,wrong_units_exceed_units
+1365,2026-09-27,North,Evening,Bulky,0,1,205,9.96,0,0 days 09:57:36,0,invalid_units;sku_count_exceeds_units
+412,2026-08-24,North,Day,Mixed,22,16,74,,1,,21,invalid_pick_minutes
+1508,2026-08-28,North,Evening,Bulky,7,6,173,,0,,7,invalid_pick_minutes
+823,2026-09-30,North,Day,Small,0,1,777,15.78,0,0 days 15:46:48,0,invalid_units;sku_count_exceeds_units
+2787,2026-08-30,North,Day,Bulky,2,1,293,,0,,2,invalid_pick_minutes
+21,2026-09-16,North,Evening,Bulky,32,2,375,24.02,-1,1 days 00:01:12,33,invalid_wrong_units
